@@ -21,12 +21,32 @@ type User struct {
 
 2. Смена пароля
 эндпойнт: http://localhost:6969/user/password
+Json:
+{
+"newPassword": "1211232133123"
+}
 
 3. Смена eмейла 
 эндпойнт: http://localhost:6969/user/email
+Json:
+{
+"newEmail": "1211232133123"
+}
 
 4. Биография пользователя
 эндпойнт: http://localhost:6969/user/about
+Json:
+{
+"about": "1211232133123"
+}
 
 5. Получение списка пользователей
 эндпойнт: http://localhost:6969/users
+ГЕТ запрос без тела. 
+Возвращается джсон с массивом пользователей
+{
+"id": "cb6ace66-ec18-11ed-a05b-0242ac120003",
+"name": "Taras",
+"email": "taras@sobaka.sobaka",
+"password": "1211232133123"
+} 
