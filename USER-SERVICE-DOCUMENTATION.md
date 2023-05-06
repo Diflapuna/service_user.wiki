@@ -1,5 +1,6 @@
 1. Registration. 
 эндпойнт: http://localhost:6969/registration
+метод POST
 С фронтенда прилетает json в следующем виде: 
 {
 "name": "Taras",
@@ -20,6 +21,7 @@ type User struct {
 Ошибка: 400, 500 
 
 2. Смена пароля
+метод POST
 эндпойнт: http://localhost:6969/user/password
 Json:
 {
@@ -27,6 +29,7 @@ Json:
 }
 
 3. Смена eмейла 
+метод POST
 эндпойнт: http://localhost:6969/user/email
 Json:
 {
@@ -34,6 +37,7 @@ Json:
 }
 
 4. Биография пользователя
+метод POST
 эндпойнт: http://localhost:6969/user/about
 Json:
 {
@@ -41,6 +45,7 @@ Json:
 }
 
 5. Получение списка пользователей
+метод GET
 эндпойнт: http://localhost:6969/users
 ГЕТ запрос без тела. 
 Возвращается джсон с массивом пользователей
