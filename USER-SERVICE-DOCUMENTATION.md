@@ -25,7 +25,8 @@ type User struct {
 эндпойнт: http://localhost:6969/user/password
 Json:
 {
-"newPassword": "1211232133123"
+"newPassword": "1211232133123",
+"id": "cb6ace66-ec18-11ed-a05b-0242ac120003"
 }
 
 3. Смена eмейла 
