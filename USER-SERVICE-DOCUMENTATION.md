@@ -64,3 +64,12 @@ Json:
 {
 "id": "2f8b704c-d642-42ac-8815-b4bd5941c7cf"
 }
+
+7. Логин/авторизация пользователя
+метод POST
+эндпойнт: http://localhost:6969/register
+json:
+{
+"email": "taras@sobaka.sobaka",
+"password": "1211232133123"
+} 
