@@ -67,7 +67,8 @@ Json:
 
 7. Логин/авторизация пользователя
 метод POST
-эндпойнт: http://localhost:6969/register
+эндпойнт: http://localhost:6969/login
+
 json:
 {
 "email": "taras@sobaka.sobaka",
