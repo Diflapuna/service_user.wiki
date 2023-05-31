@@ -74,3 +74,13 @@ json:
 "email": "taras@sobaka.sobaka",
 "password": "1211232133123"
 } 
+
+8. Получение пользователя по айдишке
+МЕТОД GET
+http://localhost:6969/user?id={user_id}
+Json
+{
+"name": "Taras",
+"email": "taras@sobaka.sobaka",
+"about": "1211232133123"
+}
